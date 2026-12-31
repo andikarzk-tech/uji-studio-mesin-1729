@@ -1,6 +1,104 @@
 {
-  "brand": "Parallel Earth",
-  "videos_per_day": 2,
+  "brand": "Uji studio",
+  "videos_per_day": 1,
   "youtube_channel_id": "",
-  "niche_mode": "whatif"
+  "niche_mode": "custom",
+  "visual": "cartoon",
+  "niche": "Deutscheasy. Kursus bahasa jerman",
+  "categories": [
+    "kosakata jerman",
+    "tata bahasa jerman",
+    "percakapan jerman",
+    "tips belajar jerman",
+    "ungkapan sehari hari",
+    "ujian bahasa jerman",
+    "budaya jerman"
+  ],
+  "tags": [
+    "belajar bahasa jerman",
+    "kursus bahasa jerman",
+    "bahasa jerman pemula",
+    "kosakata jerman",
+    "uji studio jerman",
+    "grammar jerman",
+    "tips jerman"
+  ],
+  "cta_comment": "Kira-kira bahasa Jerman apa lagi nih yang mau kita bahas? Tulis di kolom komentar ya!",
+  "subscribe_line": "Subscribe Uji Studio biar jago bahasa Jerman tanpa ribet!",
+  "character": {
+    "gaya": "mini",
+    "tokoh": "orang",
+    "motif": "polos",
+    "rambut": "topi",
+    "mata": "bulat",
+    "kepala": 44,
+    "tinggi": 38,
+    "lebar": 22,
+    "garis": 0,
+    "kotak": 0,
+    "kulit": "#f2c59d",
+    "baju": "#374151",
+    "celana": "#1f2937",
+    "helai": "#2563eb",
+    "warna_motif": "#ffffff",
+    "bagian": [
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "kacamata",
+        "warna": "#2b2b29",
+        "warna2": "#2b2b29"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "dasi",
+        "warna": "#2563eb",
+        "warna2": "#e24b4a"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "tas",
+        "warna": "#d85a30",
+        "warna2": "#fac775"
+      }
+    ]
+  },
+  "theme": "ad",
+  "duration": 45,
+  "language": "id",
+  "tts_voice": "Charon",
+  "music": "santai",
+  "render": "3d",
+  "product": {
+    "kind": "jasa",
+    "name": "Deutscheasy",
+    "about": "Kursus bahasa jerman",
+    "benefits": [
+      "Membantu calon peserta ausbildung untuk dapat dengan mudah belajar bahasa jerman"
+    ],
+    "audience": "Mahasiswa dan pekerja",
+    "price": "Rp. 100.000",
+    "cta": "Gabung sekarang",
+    "logo": {
+      "file": "logo.png",
+      "potong": true
+    }
+  }
 }
