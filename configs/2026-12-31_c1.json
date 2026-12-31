@@ -1,0 +1,104 @@
+{
+ "title": "Mau Ikut Ausbildung Tapi Terkendala Bahasa?",
+ "description": "Deutscheasy hadir sebagai layanan kursus bahasa Jerman yang cocok untuk mahasiswa dan pekerja. Apakah kamu juga punya impian ikut ausbildung di Jerman?",
+ "hashtags": "#shorts #deutscheasy #kursusbahasajerman #ausbildung #bahasajerman #mahasiswa #pekerja",
+ "scenes": [
+  {
+   "setting": "school",
+   "expression": "confused",
+   "action": "sit",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "laptop",
+   "sign": "",
+   "caption": "Mau ikut ausbildung?",
+   "say": "Kamu mahasiswa atau pekerja yang punya mimpi besar buat ikut ausbildung ke Jerman?"
+  },
+  {
+   "setting": "school",
+   "expression": "panic",
+   "action": "facepalm",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "fire",
+   "prop": "none",
+   "sign": "",
+   "caption": "Bahasa Jerman bikin pusing",
+   "say": "Tapi sering merasa takut dan bingung karena bahasa Jerman kelihatan susah banget dipelajari?"
+  },
+  {
+   "setting": "bedroom at night",
+   "expression": "sleepy",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "rain",
+   "prop": "clock",
+   "sign": "",
+   "caption": "Waktu belajar berantakan",
+   "say": "Belum lagi jadwal harianmu padat, bikin belajar sendiri jadi makin berantakan tanpa arah jelas."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Solusi tepat: Deutscheasy",
+   "say": "Tenang saja, sekarang ada Deutscheasy! Ini adalah layanan kursus bahasa Jerman yang pas buatmu."
+  },
+  {
+   "setting": "office",
+   "expression": "smug",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Untuk mahasiswa dan pekerja",
+   "say": "Layanan ini memang dirancang khusus untuk mahasiswa dan pekerja yang ingin melangkah maju."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "jump",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "",
+   "caption": "Belajar Jerman lebih mudah",
+   "say": "Deutscheasy siap membantu calon peserta ausbildung untuk dapat dengan mudah belajar bahasa Jerman."
+  },
+  {
+   "setting": "living room",
+   "expression": "love",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Hanya seratus ribu rupiah",
+   "say": "Kamu bisa ikutan kursus berkualitas ini dengan biaya seratus ribu rupiah saja lho."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "stars",
+   "prop": "none",
+   "sign": "",
+   "caption": "Wujudkan mimpimu sekarang",
+   "say": "Jangan tunda rencana kariermu di Jerman, ayo mulai persiapanmu hari ini dan gabung sekarang!"
+  }
+ ],
+ "voice": "Charon"
+}
