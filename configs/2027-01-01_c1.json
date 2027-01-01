@@ -1,0 +1,104 @@
+{
+ "title": "3 Alasan Kamu Harus Mulai Belajar Bahasa Jerman!",
+ "description": "Deutscheasy membantu persiapan ausbildung kamu jadi lebih gampang dan terjangkau. Mau mulai belajar bahasa Jerman kapan nih?",
+ "hashtags": "#shorts #kursusbahasajerman #ausbildungjerman #belajarbahasajerman #deutschland #mahasiswa #pekerja",
+ "scenes": [
+  {
+   "setting": "office",
+   "expression": "panic",
+   "action": "type",
+   "other": "boss",
+   "other_expression": "angry",
+   "fx": "fire",
+   "prop": "laptop",
+   "sign": "",
+   "caption": "Mau Ausbildung Tapi Bingung?",
+   "say": "Mau daftar ausbildung ke Jerman tapi masih bingung sama bahasanya? Mau les tapi jadwal kerja padat banget?"
+  },
+  {
+   "setting": "bedroom at night",
+   "expression": "sad",
+   "action": "sit",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "rain",
+   "prop": "none",
+   "sign": "Jadwal Penuh",
+   "caption": "Susah Bagi Waktu",
+   "say": "Banyak mahasiswa dan pekerja yang batal berangkat cuma gara-gara pusing mikirin cara belajar bahasa Jerman yang pas."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Solusi Kursus Jerman",
+   "say": "Tenang aja, sekarang ada Deutscheasy! Kursus bahasa Jerman yang fleksibel dan ramah di kantong."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "",
+   "caption": "Alasan 1: Khusus Ausbildung",
+   "say": "Alasan pertama, materi di sini membantu calon peserta ausbildung untuk dapat dengan mudah belajar bahasa Jerman dari nol."
+  },
+  {
+   "setting": "park",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Alasan 2: Cocok Semua",
+   "say": "Alasan kedua, program ini cocok banget buat mahasiswa dan pekerja yang punya kesibukan harian tinggi."
+  },
+  {
+   "setting": "park",
+   "expression": "smug",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "stars",
+   "prop": "none",
+   "sign": "",
+   "caption": "Alasan 3: Cuma 100 Ribu",
+   "say": "Alasan ketiga, harganya terjangkau banget, cuma seratus ribu rupiah saja untuk memulai langkah kamu ke Jerman."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Belajar Jerman Mudah",
+   "say": "Impian kamu buat ke Jerman sekarang bukan cuma sekadar mimpi lagi kalau belajarnya terarah."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "jump",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Gabung Sekarang Juga!",
+   "say": "Yuk wujudkan mimpi ausbildung kamu sekarang. Tunggu apa lagi, gabung sekarang!"
+  }
+ ],
+ "voice": "Charon"
+}
