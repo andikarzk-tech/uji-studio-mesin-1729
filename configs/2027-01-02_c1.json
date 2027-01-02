@@ -1,0 +1,104 @@
+{
+ "title": "Ingin Ausbildung Tapi Bingung Mulai Dari Mana?",
+ "description": "Siapkan diri untuk program ausbildung dengan mudah melalui kursus bahasa Jerman kami. Apa kendala terbesarmu saat belajar bahasa asing?",
+ "hashtags": "#shorts #belajarbahasajerman #ausbildung #ujistudio #bahasajerman #kursusbahasa #persiapanausbildung #indonesia",
+ "scenes": [
+  {
+   "setting": "bedroom at night",
+   "expression": "sad",
+   "action": "sit",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "rain",
+   "prop": "laptop",
+   "sign": "",
+   "caption": "Sulit belajar sendiri",
+   "say": "Dulu aku bingung banget pas mau persiapan ausbildung, sampai stres lihat materi bahasa Jerman yang bikin pusing."
+  },
+  {
+   "setting": "bedroom at night",
+   "expression": "confused",
+   "action": "type",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "fire",
+   "prop": "laptop",
+   "sign": "",
+   "caption": "Materi terlalu rumit",
+   "say": "Bacanya saja sudah susah, apalagi harus paham tata bahasanya buat syarat berangkat nanti."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Solusinya Deutscheasy",
+   "say": "Untungnya sekarang ada Deutscheasy dari Uji studio, layanan kursus bahasa Jerman yang bantu banget."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Belajar jadi mudah",
+   "say": "Di sini, kamu bisa belajar dengan cara yang lebih mudah untuk calon peserta ausbildung."
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "dance",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Untuk mahasiswa pekerja",
+   "say": "Kursus ini memang dirancang khusus buat mahasiswa dan pekerja yang ingin mengejar impian di Jerman."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Harga terjangkau",
+   "say": "Bayangkan, kamu bisa dapat akses kursus ini dengan harga seratus ribu rupiah saja."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "stars",
+   "prop": "none",
+   "sign": "",
+   "caption": "Mulai belajar sekarang",
+   "say": "Persiapan jadi lebih ringan dan tenang. Yuk, jangan ditunda lagi kesempatannya."
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "jump",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Gabung sekarang",
+   "say": "Langsung saja klik dan gabung sekarang untuk mulai perjalanan bahasa Jerman kamu."
+  }
+ ],
+ "voice": "Charon"
+}
